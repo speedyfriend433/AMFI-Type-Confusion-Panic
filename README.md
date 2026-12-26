@@ -1,4 +1,4 @@
-# Merry Christmas! Here's AMDI panic gift
+# Merry Christmas! Here's AMFI panic gift
 
 AMFI's in-kernel launch-constraint engine (TLE) evaluates Lightweight Code Requirements (LWCRs). An LWCR can contain an
 `entitlements: { $query: [ [opcode, param], ... ] }` clause. `TLE::queryOpDeserializer` only checks that each `$query`
